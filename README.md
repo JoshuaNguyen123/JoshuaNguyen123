@@ -1,6 +1,6 @@
 <a href="https://joshuanguyen123.github.io/"><img src="assets/banner.svg" width="100%" alt="Joshua H Nguyen. Hi, I'm Josh. I build. I'm an engineer. I love building with AI, technology, and the outdoors."></a>
 
-Day to day I'm a forward-deployed engineer, which means I build AI tools right next to the people who use them. Lately that's mostly agents.
+Day to day I'm a forward-deployed engineer, which means working directly with people and technology. Lately that work has encompassed Ai workflows, Ai agents and Ai voice agents. 
 
 Most of my projects live in private repos, so the best place to see what I'm up to is my site. Every project there has a write-up and a diagram of how it works.
 
