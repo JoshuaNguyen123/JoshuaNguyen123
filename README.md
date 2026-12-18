@@ -11,3 +11,5 @@ Most of my projects live in private repos, so the best place to see what I'm up 
 </table>
 
 [Work](https://joshuanguyen123.github.io/work/) · [Writing](https://joshuanguyen123.github.io/blog/) · [Activity](https://joshuanguyen123.github.io/activity/) · [LinkedIn](https://www.linkedin.com/in/joshua-nguyen-6a812a210)
+
+<sub>Photograph: Glacier National Park, Montana. Ansel Adams, early 1940s. U.S. National Archives. Public domain.</sub>
